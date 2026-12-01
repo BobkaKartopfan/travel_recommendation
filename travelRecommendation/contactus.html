@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Exploribl</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav aria-label="Main navigation">
+    <span class="brand">Exploribl</span>
+
+    <div class="nav-links">
+      <a href="./travel_recommendation.html">Home</a>
+      <a href="./aboutus.html">About Us</a>
+      <a href="./contactus.html" aria-current="page">Contact Us</a>
+    </div>
+  </nav>
+
+  <main id="contact">
+    <h1>Contact Us</h1>
+    <p>Have a question or a destination to suggest?</p>
+
+    <form class="contact-form" method="post">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" autocomplete="name" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+
+      <label for="subject">Subject</label>
+      <input id="subject" name="subject" type="text" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">Send Message</button>
+      <p id="contact-status" role="status"></p>
+    </form>
+  </main>
+
+  <script>
+    const contactForm = document.querySelector('.contact-form');
+    const contactStatus = document.querySelector('#contact-status');
+
+    contactForm.addEventListener('submit', event => {
+      event.preventDefault();
+      contactStatus.textContent = 'Message delivery is unavailable in this demo.';
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+{
+  "countries": [
+    {
+      "id": 1,
+      "name": "Australia",
+      "cities": [
+        {
+          "name": "Sydney, Australia",
+          "timeZone": "Australia/Sydney",
+          "imageUrl": "images/sydney.jpg",
+          "description": "Walk around Sydney Harbour for views of the Opera House and Harbour Bridge."
+        },
+        {
+          "name": "Melbourne, Australia",
+          "timeZone": "Australia/Melbourne",
+          "imageUrl": "images/melbourne.jpg",
+          "description": "Spend a day exploring Melbourne’s galleries, cafés, and restaurants."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Japan",
+      "cities": [
+        {
+          "name": "Tokyo, Japan",
+          "timeZone": "Asia/Tokyo",
+          "imageUrl": "images/tokyo.jpg",
+          "description": "Visit in spring for the cherry blossoms, or take time to explore Tokyo’s neighborhoods."
+        },
+        {
+          "name": "Kyoto, Japan",
+          "timeZone": "Asia/Tokyo",
+          "imageUrl": "images/kyoto.jpg",
+          "description": "Explore Kyoto’s temples and gardens, then stop at a traditional tea house."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Brazil",
+      "cities": [
+        {
+          "name": "Rio de Janeiro, Brazil",
+          "timeZone": "America/Sao_Paulo",
+          "imageUrl": "images/rio.jpg",
+          "description": "Spend time on Rio’s beaches or take in the view from Sugarloaf Mountain."
+        },
+        {
+          "name": "São Paulo, Brazil",
+          "timeZone": "America/Sao_Paulo",
+          "imageUrl": "images/sao-paulo.jpg",
+          "description": "Spend the afternoon at a museum or gallery, then head out for live music."
+        }
+      ]
+    }
+  ],
+  "temples": [
+    {
+      "id": 1,
+      "name": "Angkor Wat, Cambodia",
+      "timeZone": "Asia/Phnom_Penh",
+      "imageUrl": "images/angkor-wat.jpg",
+      "description": "Walk past carved stone galleries and towers at this temple complex near Siem Reap."
+    },
+    {
+      "id": 2,
+      "name": "Taj Mahal, India",
+      "timeZone": "Asia/Kolkata",
+      "imageUrl": "images/taj-mahal.jpg",
+      "description": "See the white marble mausoleum in Agra and walk past its gardens and reflecting pool."
+    }
+  ],
+  "beaches": [
+    {
+      "id": 1,
+      "name": "Bora Bora, French Polynesia",
+      "timeZone": "Pacific/Tahiti",
+      "imageUrl": "images/bora-bora.jpg",
+      "description": "Swim in the lagoon or stay in one of the overwater bungalows along the shore."
+    },
+    {
+      "id": 2,
+      "name": "Copacabana Beach, Brazil",
+      "timeZone": "America/Sao_Paulo",
+      "imageUrl": "images/copacabana.jpg",
+      "description": "Walk the beachfront in Rio de Janeiro and stop for a swim or a game of beach volleyball."
+    }
+  ]
+}

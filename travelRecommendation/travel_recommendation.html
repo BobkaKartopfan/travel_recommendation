@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exploribl | Travel Recommendations</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav aria-label="Main navigation">
+    <span class="brand">Exploribl</span>
+
+    <div class="nav-links">
+      <a href="./travel_recommendation.html" aria-current="page">Home</a>
+      <a href="./aboutus.html">About Us</a>
+      <a href="./contactus.html">Contact Us</a>
+    </div>
+
+    <form class="search-bar" role="search">
+      <input type="search" name="keyword" placeholder="Search destinations" aria-label="Search recommendations">
+      <button type="submit">Search</button>
+      <button type="reset">Reset</button>
+    </form>
+  </nav>
+
+  <section id="recommendations" aria-label="Destination recommendations" aria-live="polite"></section>
+
+  <main id="home">
+    <h1>Explore Your Dream Destination</h1>
+    <p>Find beaches, temples, and cities to visit. Search by place or country for photos, short descriptions, and local times.</p>
+  </main>
+
+  <script src="travel_recommendation.js"></script>
+</body>
+</html>
